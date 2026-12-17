@@ -1,0 +1,152 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: #f2f7fc;
+  color: #40536b;
+  font-family: sans-serif;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+header {
+  padding: 20px 4px 28px;
+}
+
+.subtitle {
+  color: #91a9c5;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  color: #638bb8;
+  font-size: 27px;
+  margin: 8px 0;
+}
+
+header p:last-child {
+  color: #91a0b2;
+  font-size: 13px;
+}
+
+.calendar,
+.record {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 20px #dce7f233;
+}
+
+h2 {
+  font-size: 17px;
+  color: #587da6;
+}
+
+/* 달력 월 이동 영역 */
+.month-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.month-navigation h2 {
+  margin: 0;
+  text-align: center;
+  flex: 1;
+}
+
+.month-navigation button {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  background: #edf4fb;
+  color: #638bb8;
+  font-size: 13px;
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  gap: 8px 2px;
+}
+
+.weekdays {
+  color: #9bacc0;
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+
+/* 일요일 */
+.weekdays span:first-child,
+.days span:nth-child(7n + 1) {
+  color: #e69aaa;
+}
+
+/* 토요일 */
+.weekdays span:last-child,
+.days span:nth-child(7n) {
+  color: #78aee0;
+}
+
+.days span {
+  padding: 9px 0;
+  font-size: 13px;
+  border-radius: 50%;
+  min-width: 0;
+}
+
+#date-detail {
+  margin-top: 18px;
+  padding: 12px;
+  background: #f4f8fc;
+  border-radius: 12px;
+  color: #587da6;
+  font-size: 13px;
+  text-align: center;
+}
+
+.calendar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+  color: #8799ad;
+  font-size: 11px;
+}
+
+.record p {
+  color: #94a3b5;
+  font-size: 13px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #e8f1fb;
+  color: #587da6;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+button:active {
+  background: #d6e7f8;
+}
