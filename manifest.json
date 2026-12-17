@@ -1,1 +1,11 @@
 
+{
+  "name": "Blooming Days",
+  "short_name": "Blooming Days",
+  "start_url": "/blooming-days/",
+  "scope": "/blooming-days/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#dceeff",
+  "description": "나만의 생리 기록 달력"
+}
